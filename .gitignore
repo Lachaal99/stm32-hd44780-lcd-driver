@@ -1,0 +1,19 @@
+# Device Toolchain Binaries and Build Folders
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# STM32CubeIDE Internal Metadata Configuration Files
+.settings/
+.project
+.cproject
+.mxproject
+
+# OS Specific Temporary Files
+.DS_Store
+Thumbs.db
